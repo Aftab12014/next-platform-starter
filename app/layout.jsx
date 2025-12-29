@@ -4,14 +4,17 @@ import { Header } from '../components/header';
 
 export const metadata = {
     title: {
-        template: '%s | Netlify',
-        default: 'Netlify Starter'
-    }
+        template: '%s | Aftab Ahmed Portfolio',
+        default: 'Aftab Ahmed - Software Engineer Portfolio'
+    },
+    description: 'Portfolio of Vairagkar Aftab Ahmed - Software Engineer specializing in Python, Java, AI, and Computer Vision',
+    keywords: ['Software Engineer', 'Python', 'Java', 'AI', 'Computer Vision', 'Portfolio'],
+    authors: [{ name: 'Vairagkar Aftab Ahmed' }],
 };
 
 export default function RootLayout({ children }) {
     return (
-        <html lang="en">
+        <html lang="en" className="scroll-smooth">
             <head>
                 <link rel="icon" href="/favicon.svg" sizes="any" />
             </head>
